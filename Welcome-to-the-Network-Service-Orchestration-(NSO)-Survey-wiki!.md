@@ -6,4 +6,4 @@ a “living document” driven by community contributions as NSO evolves.
 
 The survey is organized as depicted in the figure below.
 
-![Organization of the NSO survey.](https://github.com/intrig-unicamp/publications/blob/master/NSO-Survey/Figures/01_Introduction/Organization.pdf)
+![Organization of the NSO survey.](https://github.com/intrig-unicamp/publications/blob/master/NSO-Survey/Figures/01_Introduction/org.jpg)
