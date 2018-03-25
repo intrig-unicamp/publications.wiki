@@ -13,9 +13,13 @@ The survey is organized as depicted in the figure below.
 
 ### Authors
 [Nathan F. Saraiva de Sousa](https://intrig.dca.fee.unicamp.br/nsaraiva/)
+
 [Danny A. Lachos Perez](http://lattes.cnpq.br/5466177320244302)
+
 [Raphael V. Rosa](https://intrig.dca.fee.unicamp.br/raphaelvrosa/)
+
 [Mateus A. S. Santos](http://lattes.cnpq.br/6070243976579939)
+
 [Christian Esteve Rothenberg](https://intrig.dca.fee.unicamp.br/christian/)
 
 ### Acknowledgment
