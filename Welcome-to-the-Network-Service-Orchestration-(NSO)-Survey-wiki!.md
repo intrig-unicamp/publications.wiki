@@ -7,3 +7,10 @@ a “living document” driven by community contributions as NSO evolves.
 The survey is organized as depicted in the figure below.
 
 ![Organization of the NSO survey.](https://github.com/intrig-unicamp/publications/blob/master/NSO-Survey/Figures/01_Introduction/org.png)
+
+### Acknowledgment
+
+This research was supported by the Innovation Center, Ericsson S.A., Brazil, grant UNI.62. The authors would also like
+to express their gratitude to review contributions from David Moura, Lucian Beraldo, Nazrul Islam, and Suneet Singh (in
+alphabetical order) funded by the EU-Brazil NECOS project under grant agreement no. 777067. The authors are thankful
+for any feedback to improve the work. Do not hesitate to contact the authors and/or via github.
